@@ -1,6 +1,6 @@
-# MoneyMap · Backend
+# Cuadra · Backend
 
-La API de MoneyMap: registrar ingresos y gastos, ver cuánto podés gastar (Safe to Spend), metas, presupuestos, reportes y registro por voz. La usan la app (iOS y Android) y la web.
+La API de Cuadra: registrar ingresos y gastos, ver cuánto podés gastar (Safe to Spend), metas, presupuestos, reportes y registro por voz. La usan la app (iOS y Android) y la web.
 
 **Tecnologías:** Python 3.12 · FastAPI · PostgreSQL 16 · Redis · Celery · Docker Compose. En producción corre en nuestro servidor con Dokploy.
 
@@ -33,8 +33,8 @@ La API de MoneyMap: registrar ingresos y gastos, ver cuánto podés gastar (Safe
 Bajá el repositorio y entrá a la carpeta:
 
 ```bash
-git clone https://github.com/MoneyMapNexus/moneymap-back.git
-cd moneymap-back
+git clone https://github.com/Mau6987/cuadra-back.git
+cd cuadra-back
 cp .env.example .env          # la configuración de desarrollo; ya sirve tal cual
 ```
 
